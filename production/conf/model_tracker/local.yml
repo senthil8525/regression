@@ -1,0 +1,7 @@
+driver: mlflow
+backend_store:
+  uri: sqlite:////mnt/d/regression/regression/mlruns/mlflow.db
+artifact_store:
+  uri: file:///mnt/d/regression/regression/mlruns
+model_registry:
+  uri: sqlite:////mnt/d/regression/regression/mlruns/mlflow.db

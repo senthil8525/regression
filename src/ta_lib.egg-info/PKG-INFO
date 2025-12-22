@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: ta_lib
+Version: 1.1.8
+Summary: DS Templates
+Author: Tiger Analytics
+Requires-Python: >=3.8, <3.11
+Dynamic: author
+Dynamic: requires-python
+Dynamic: summary
